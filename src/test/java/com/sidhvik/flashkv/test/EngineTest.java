@@ -28,8 +28,8 @@ public final class EngineTest {
         reopenedTableGetReturnsDefensiveCopy();
         reopenedMemtableGetReturnsDefensiveCopy();
         walRecoveryAfterReopen();
-        deletedKeyStaysDeletedAfterCrash();
         writesSurviveTornWalRecovery();
+        deletedKeyStaysDeletedAfterCrash();
         recoveryKeepsOnlyCompleteWalRecords();
         flushedDataSurvivesReopen();
         deleteShadowsOlderSSTable();
